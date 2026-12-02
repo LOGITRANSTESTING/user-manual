@@ -47,8 +47,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - [ ] User to review the previews.
 - [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
 - [x] Rule Groups: Add, Edit, Copy, Delete drafted (updates below; Delete waiting for the user's review).
-- [ ] Rules: Add, Edit, Delete, Copy - same wording as Rule Groups; screenshots to request.
-- [ ] Rule Criteria: Add, Edit, Delete, Copy - same wording as Rule Groups; screenshots to request.
+- [ ] Rules: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
+- [ ] Rule Criteria: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
 ## Open questions (waiting for the user)
@@ -174,3 +174,26 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Test build OK (9 topics, no exclusions needed any more).
 - Rule Groups Add/Edit/Delete/Copy all drafted. Next: user review of Delete, then ask for the Rules screenshots (Add, Edit, Delete, Copy - same wording as Rule Groups).
 - 02/12/2026 11:31: user CONFIRMED the Delete page (locked). Next: Rules - Add first; user is attaching the Rules Add screenshots.
+
+## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
+Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
+Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen's list image, reused on all four pages.
+- All pages: Step 1 `Click on "**<Screen>**" from the "**Global Restrictions Setup**" list.` (list image, item n1, bottom-right corner -
+  bottom-left covers the green ticks). Step 2 `Upon clicking "**<Screen>**", User will be shown the <Screen> screen.`
+  Image 8 shows Rule Groups SELECTED -> need a list screenshot with Rules / Rule Criteria selected (one per screen).
+- Add: PDC (unique code) -> [Add] n3 -> pop-up -> `Enter the "**f1**", ... as given below and click on [next]` -> builder: `Enter the details
+  as given below and click on [View]` -> rule auto populated on the right -> [Validate] -> success -> [Return] -> rule in the condition field ->
+  [Submit] -> `If successfully submitted, a success message is shown as given below and the "**X**" record is added.` + Notes (AND / OR header
+  = group, rows = filters; Add Filter / Add Group images rebuilt on the first-set builder image, unnumbered boxes).
+- Edit: PDC -> edit icon `(edit icon) of the required <Screen> record` -> `The user can edit the data as shown below and click on ...` ->
+  `**Note** : ... Rule Expression panel ...` right above the builder edit step -> same as Add -> `... record is updated.`
+- Copy: PDC -> copy icon -> `the user is shown <Screen> pop up screen with the details of the selected <Screen> record as given below.` (unmarked)
+  -> `The user can edit the data as shown below and click on [Submit]. It is mandatory to change the "**<code>**" so that ... duplicate ... not allowed.`
+  (two-box / one-number: entry area + Submit) -> final grid with the donor shot's success message moved in, new row boxed unnumbered.
+- Delete: no PDC -> delete icon -> `User will be shown an alert to confirm.` -> `Click on [Ok].` (Ok n5, left edge) -> `If successfully deleted,
+  a success message is shown as given below and the "**X**" record is removed from the list.` (success message moved in, nothing boxed).
+- Marking: numbers continue across images; success messages NEVER marked; row icons get a padded box with the number bottom-right (user's
+  Copy choice) when the house spots are blocked; crop the app header off pop-up shots that carry it (user OK'd on Edit 05 / Copy 03);
+  inline crops cut fresh from the new screenshots; every image gets a mapping copy + preview; test build; PROGRESS; commit/push.
+- ASK per screen (never guess): the unique field for the PDC/Copy (Rules -> "Rule Code"? Rule Criteria -> unknown); whether the pop-up has
+  the condition builder (if not, the builder steps/notes change - ask); any step that does not match the Rule Groups flow.
