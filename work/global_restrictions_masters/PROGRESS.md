@@ -101,7 +101,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 
 ## Open questions (Rule Groups Add) - ANSWERED 02/12/2026 10:30
 3. ANSWER: use 08 as it is, NO box (img/rg_add_08.png = prep only). Question was - Image 08: the visible TEST_GROUP row is the OLD record (30/11/2026, BDS_REFERENCE) - it is already in the grid behind
-   the pop-up in 03/07. The new record (T_ID_CARGO_NOTES_CDA / BN_REFERENCE) is not visible (Items 27 -> 28, likely page 2).
+   the pop-up in 03/07. The new record (T_ID_CARGO_NOTES_CDA / BN_REFERENCE) is not visible (08 pager hidden by the success bar; likely on page 2).
    Options: user sends a screenshot showing the new record, OR keep 08 with no row box.
 4. ANSWER: keep the PDC "The Rule Group Code should be unique." (asked because a TEST_GROUP code already existed and the insert still succeeded).
-- Rule Groups Add page + images DONE. Next: ask the user for the Rule Groups Edit screenshots, then Delete, then Copy.
+- Rule Groups Add page + images DONE. Next: Rule Groups Edit screenshots requested (grid + edit icon, edit pop-up + save button, condition builder if changed, success message), then Delete, then Copy.
+- Step 1 menu image on Edit/Delete/Copy reuses img/rg_add_01.png (same screen, same number 1).
