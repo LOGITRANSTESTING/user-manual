@@ -1,0 +1,5 @@
+pages/global_restrictions_masters.md
+  pages/content_section.md
+    pages/rule_groups.md
+    pages/rules.md
+    pages/rule_criteria.md
