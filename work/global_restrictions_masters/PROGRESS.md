@@ -19,6 +19,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
       Rule Criteria
   ```
   Page names follow the on-screen labels (Rule Groups / Rules / Rule Criteria).
+- Rule Groups / Rules / Rule Criteria are parent pages: each will get child How to pages for that screen's own
+  functions (e.g. Add, Edit, Delete, Copy) - to be listed by the user.
 
 ## Screenshots (`screenshots/Global Restrictions Masters/`)
 | File | Content |
@@ -43,8 +45,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 
 ## Open questions (waiting for the user)
 1. Template: use `template/ILISCyber_Template.gui` or the built-in house template?
-2. Content of the Rule Groups / Rules / Rule Criteria pages: data screen under the bold-underlined
-   "<Screen> - Result Grid" heading only, or also text? Do the data screens still also go on the overview page?
+2. Body of the Rule Groups / Rules / Rule Criteria pages: data screen under the bold-underlined
+   "<Screen> - Result Grid" heading (proposed). Do the data screens also go on the overview page?
 3. Content Section page text: the default says "divided into two sections: Query Parameters, Result Grid" -
    what should it say now?
 4. Query screen has Master Name + Go (no Search/Reset): where does the query screenshot go and what line for Go?
