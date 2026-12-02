@@ -106,3 +106,16 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 4. ANSWER: keep the PDC "The Rule Group Code should be unique." (asked because a TEST_GROUP code already existed and the insert still succeeded).
 - Rule Groups Add page + images DONE. Next: Rule Groups Edit screenshots requested (grid + edit icon, edit pop-up + save button, condition builder if changed, success message), then Delete, then Copy.
 - Step 1 menu image on Edit/Delete/Copy reuses img/rg_add_01.png (same screen, same number 1).
+
+## Update 02/12/2026 10:39 - Rule Groups Edit page + images
+- User: Step 1 = image 8 (menu, reuses img/rg_add_01.png), then the pencil icon, then same as Add, worded "The user can edit the data as shown below".
+- User: side-window note right above the edit step -> "**Note** : ... Rule Expression panel ..." placed right above Step 7 (panel name chosen by me - offer to rename).
+- Screenshots saved: screenshots/Global Restrictions Masters/rule_groups_edit/02..08. 05_view_raw keeps the app header bar (not cropped: "never modify screenshot content unless told") - asked the user.
+- Offsets vs Add shots: 03 -2, 04 0, 05 +49 (header), 06 +1, 07 -5 -> Add box geometry reused. Specs: build/rg_edit_specs.json (original coords).
+- 02 pencil: left-edge circle touched the vertical "G" (1 px) and the right edge would cover the delete icon -> rule e, top-left corner, box padded left [20,203,55,228].
+- 08 prep only (no box) + unmarked mapping copy, same as Add 08.
+- Add page fix: UI names now bold inside double quotes (Step 5 fields, Step 11 Object Default Condition, Notes AND / OR) per step-templates.md.
+- Previews: grm_rg_edit_1/2, grm_rg_edit_mapping_1/2, grm_rg_add_mapping_1/2 (Add mapping copies had not been previewed before).
+- Test build OK (Delete/Copy placeholder pages excluded - they still point at the missing rg_nav_01.png until their screenshots arrive).
+- Open: (1) PDC "The Rule Group Code should be unique." on Edit too? (2) crop the header off image 05? (3) "Rule Expression panel" name OK?
+- Next: Rule Groups Delete screenshots, then Copy.

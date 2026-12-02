@@ -1,0 +1,33 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rule_groups_edit/05_view_raw.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1953,
+  954
+ ],
+ "marks": [
+  {
+   "box": [
+    1135,
+    437,
+    1284,
+    459
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    1513,
+    824,
+    1597,
+    861
+   ],
+   "n": 9,
+   "pos": "right"
+  }
+ ]
+}

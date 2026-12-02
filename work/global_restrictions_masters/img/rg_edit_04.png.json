@@ -1,0 +1,37 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rule_groups_edit/04_condition_builder.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1953,
+  901
+ ],
+ "marks": [
+  {
+   "box": [
+    427,
+    389,
+    1030,
+    466
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    1042,
+    390,
+    1109,
+    427
+   ],
+   "n": 7,
+   "pos": "right",
+   "at": [
+    1036,
+    408
+   ]
+  }
+ ]
+}
