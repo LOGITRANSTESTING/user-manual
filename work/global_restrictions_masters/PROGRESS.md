@@ -72,3 +72,7 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   07 Object Default Condition unnumbered + Submit n12; 08 success bar UNMARKED + new record box.
 - 08: TEST_GROUP is the last row (y~764), so box it with no number.
 - Edit/Delete/Copy and Rules/Rule Criteria reuse this wording once confirmed.
+
+## Update 02/12/2026 09:50 - Add Filter / Add Group sub-steps
+- Saved 04a_builder_empty, 04b_filter_added, 04c_group_added (record YU985083, empty builder state).
+- Proposed: split old Step 7 into Add Filter (04a mark btn -> 04b box new row) and Add Group (04a mark btn -> 04c box new group); steps renumber to 17. Awaiting user OK.
