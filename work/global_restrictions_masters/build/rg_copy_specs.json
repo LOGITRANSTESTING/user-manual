@@ -1,0 +1,7 @@
+{
+ "02_optionA": [{"box": [76, 203, 99, 243], "n": 3, "pos": "bottomleft"}],
+ "02_optionB": [{"box": [76, 203, 99, 243], "n": 3, "pos": "bottomright"}],
+ "04": [{"pair": {"big": [417, 318, 1598, 541], "btn": [1519, 551, 1597, 589]}, "n": 5, "type": "popup"}],
+ "05_rowbox": [{"box": [31, 202, 1602, 227], "n": null}],
+ "_note": "02: all house spots blocked for a tight icon box (delete icon left, text right, icons of the row above) -> box padded down into the blank grid area, user picks the corner. 03 = crop --box 0,50,1918,911 of 03_popup_copied_raw.png (app header off, pending user OK). 05 coords on build/rg_copy_05_src.png (image 5 + image 4 success bar)."
+}

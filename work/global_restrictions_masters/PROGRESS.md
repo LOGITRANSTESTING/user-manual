@@ -127,3 +127,20 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Previews refreshed: grm_rg_edit_2, grm_rg_edit_mapping_1, plus grm_rg_edit_05_cropped (edited image).
 - Open: (3) "Rule Expression panel" name - told the user, change if they want.
 - Rule Groups Edit DONE. Next: ask for the Rule Groups Delete screenshots, then Copy.
+
+## Update 02/12/2026 11:08 - Rule Groups Copy (draft, waiting for answers)
+- User: Step 1 = image 8 (reuses img/rg_add_01.png); copy icon opens TEST_GROUP_1's pop-up; the user can edit anything but MUST change the code (duplicates not allowed); then Submit.
+  Image 4's success message goes into image 5; only image 5 is used in the flow.
+- Screenshots (screenshots/Global Restrictions Masters/rule_groups_copy/): 02_copy_icon = image 1, 03_popup_copied_raw = image 2 (has the 50 px app header),
+  04_code_changed_submit = image 3, 05_record_added = image 5, 05a_success_bar_donor = image 4 (donor only, not in the flow).
+- build/rg_copy_05_src.png = image 5 + image 4's success bar: recipe copy_from_neighbour_offset, region 31,831,1919,861 -> x 31, y 830 (checked pixel-exact).
+- build/rg_copy_03_src.png = image 2 with the app header cropped (crop --box 0,50,1918,911, same as Edit 05) - WAITING for the user's OK.
+- Marked: img/rg_copy_04.png = pair (entry area [417,318,1598,541] + Submit [1519,551,1597,589]) n=5, at (1558,546); mapping copy made. Specs: build/rg_copy_specs.json.
+- Page draft: pages/how_to_copy_rule_group.md (PDC unique code; Steps 1-5 + closing line naming TEST_GROUP_2).
+- Open questions (previews in output/previews/):
+  (1) number 3 on the copy icon: every house spot is blocked (delete icon left, text right, icons of the row above), box padded down to [76,203,99,243];
+      Option A bottom-left corner (recommended) / Option B bottom-right corner - grm_rg_copy_options_3.png
+  (2) crop the app header off image 2? - grm_rg_copy_03_crop.png
+  (3) unnumbered box on the new TEST_GROUP_2 row in the final image? - grm_rg_copy_05_options.png
+  Success bar edit shown in grm_rg_copy_05_success_bar.png.
+- Next after answers: mark img/rg_copy_02 (+ mapping), prep img/rg_copy_03 + img/rg_copy_05 (+ mapping copies), flow previews, test build, commit/push; then ask for the Delete screenshots.
