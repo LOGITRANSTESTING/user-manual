@@ -70,5 +70,5 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Planned marking: 01 Rule Groups item n1; 02 Add n3; 03 pair popup (4 fields / condition-edit icon) n5;
   04 pair popup (builder panel / View) n7; 05 right panel unnumbered + Validate n9; 06 success bar UNMARKED + Return n10;
   07 Object Default Condition unnumbered + Submit n12; 08 success bar UNMARKED + new record box.
-- OPEN: 08_record_added.png does not show the new record (see questions in chat).
+- 08: TEST_GROUP is the last row (y~764), so box it with no number.
 - Edit/Delete/Copy and Rules/Rule Criteria reuse this wording once confirmed.
