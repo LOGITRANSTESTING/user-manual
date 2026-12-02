@@ -45,7 +45,10 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 
 ## Next
 - [ ] User to review the previews.
-- [ ] User to list the How to pages under Rule Groups / Rules / Rule Criteria and give their screenshots.
+- [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
+- [x] Rule Groups: Add, Edit, Copy, Delete drafted (updates below; Delete waiting for the user's review).
+- [ ] Rules: Add, Edit, Delete, Copy - same wording as Rule Groups; screenshots to request.
+- [ ] Rule Criteria: Add, Edit, Delete, Copy - same wording as Rule Groups; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
 ## Open questions (waiting for the user)
@@ -153,3 +156,20 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Previews: grm_rg_copy_1 (flow), grm_rg_copy_mapping_1, plus the decision sheets grm_rg_copy_options_3 / _03_crop / _05_options / _05_success_bar.
 - Test build OK (Delete placeholder excluded - still points at the missing rg_nav_01.png).
 - Rule Groups Copy DONE. Next: ask for the Rule Groups Delete screenshots.
+
+## Update 02/12/2026 11:28 - Rule Groups Delete - DONE (waiting for user review)
+- User: Step 1 = image 8 (reuses img/rg_add_01.png); click the delete icon, then Ok; image 3's success message goes into image 4; only image 4 is used in the flow.
+- Screenshots (screenshots/Global Restrictions Masters/rule_groups_delete/): 02_delete_icon = image 1, 03_alert_ok = image 2 (dimmed, no white edge strips),
+  04_record_deleted = image 4 (grid page 2 after the delete), 04a_success_bar_donor = image 3 (donor only, not in the flow).
+- build/rg_delete_04_src.png = image 4 + image 3's success bar: recipe copy_from_neighbour_offset, region 31,831,1919,861 -> x 31, y 831 (dy 0; checked pixel-exact).
+- img/btn_ok.png = crop --box 764,440,940,476 of 03_alert_ok.png (177x37, same margin as the other button crops).
+- img/rg_delete_02.png: box [54,201,77,241] n=3 pos bottomright - same geometry problem as Copy 02, so the user's Copy choice (bottom-right) is reused.
+- img/rg_delete_03.png: prepped with --no-crop (prep wanted to cut 17 px on the right = the grid's scrollbar + a header icon = app content).
+  Ok box [761,437,943,479] (border + 4 px) n=5 pos left (house spot a; the box is >160 px wide so mark would class it 'line' -> bottom-left).
+- img/rg_delete_04.png = prep of build/rg_delete_04_src.png, NO marks (success bar never marked; the deleted record cannot be boxed).
+- Mapping copies: "mapping images/rg_delete_02..04.png" (04 unmarked). Specs: build/rg_delete_specs.json.
+- Page: pages/how_to_delete_rule_group.md rewritten - Steps 1-5 ("User will be shown an alert to confirm." + "Click on [Ok]." = house precedent
+  billing_activity how_to_cancel_tax_invoice) + "If successfully deleted, ... "TEST_GROUP_2" record is removed from the list." (precedent how_to_cancel_debit_note). No PDC.
+- Previews: grm_rg_delete_1 (flow), grm_rg_delete_mapping_1, grm_rg_delete_04_success_bar.
+- Test build OK (9 topics, no exclusions needed any more).
+- Rule Groups Add/Edit/Delete/Copy all drafted. Next: user review of Delete, then ask for the Rules screenshots (Add, Edit, Delete, Copy - same wording as Rule Groups).

@@ -1,0 +1,6 @@
+{
+ "02": [{"box": [54, 201, 77, 241], "n": 3, "pos": "bottomright"}],
+ "03": [{"box": [761, 437, 943, 479], "n": 5, "pos": "left"}],
+ "04": "prep only (no marks) of build/rg_delete_04_src.png",
+ "_note": "02: same geometry as Copy 02 (all house spots blocked for the tight delete-icon box: edit icon left, copy icon right, CTNR row above) -> box padded down into the blank grid area, number at the bottom-right corner like the user's Copy choice (Option B). 03: prepped with --no-crop (side_crop wanted to cut 17 px on the right = the grid's own scrollbar + a header icon, i.e. app content); Ok box = button border + 4 px; box is 182 px wide so mark classes it 'line' -> pos 'left' forces house spot (a) without the auto-pad that would push the box past the alert frame. 04 = image 4 (04_record_deleted.png) + image 3's success bar (04a_success_bar_donor.png) via recipes/copy_from_neighbour_offset.json region=31,831,1919,861 x=31 y=831 (dy 0: pager borders at y 832/860 in both)."
+}
