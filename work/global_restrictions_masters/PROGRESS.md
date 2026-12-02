@@ -144,3 +144,12 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   (3) unnumbered box on the new TEST_GROUP_2 row in the final image? - grm_rg_copy_05_options.png
   Success bar edit shown in grm_rg_copy_05_success_bar.png.
 - Next after answers: mark img/rg_copy_02 (+ mapping), prep img/rg_copy_03 + img/rg_copy_05 (+ mapping copies), flow previews, test build, commit/push; then ask for the Delete screenshots.
+
+## Update 02/12/2026 11:20 - Rule Groups Copy answers - DONE
+- ANSWER (1): number 3 on the box's BOTTOM-RIGHT corner (Option B). img/rg_copy_02.png: box [76,203,99,243] n=3 pos bottomright.
+- ANSWER (2): crop the app header off image 2. img/rg_copy_03.png = prep of build/rg_copy_03_src.png (no marks).
+- ANSWER (3): unnumbered box on the new TEST_GROUP_2 row. img/rg_copy_05.png = build/rg_copy_05_src.png + box [31,202,1602,227] n=null (success bar NOT marked).
+- Mapping copies: "mapping images/rg_copy_02..05.png" (03 unmarked). Specs: build/rg_copy_specs.json.
+- Previews: grm_rg_copy_1 (flow), grm_rg_copy_mapping_1, plus the decision sheets grm_rg_copy_options_3 / _03_crop / _05_options / _05_success_bar.
+- Test build OK (Delete placeholder excluded - still points at the missing rg_nav_01.png).
+- Rule Groups Copy DONE. Next: ask for the Rule Groups Delete screenshots.
