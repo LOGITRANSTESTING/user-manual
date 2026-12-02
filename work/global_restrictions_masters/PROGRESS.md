@@ -84,3 +84,23 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   build/rg_note_filter.png = base + builder panel [422,425..1115,759] from 04b (dy+1) + BN_REFERENCE field text back from base
   build/rg_note_group.png  = base + builder panel from 04c (dy+1). Checked: changes only inside the panel.
 - Planned note marks (unnumbered): Add Filter + new filter row; Add Group + new group row. Awaiting user OK.
+
+## Update 02/12/2026 10:00 - user confirmed
+- User OK'd notes + unnumbered note marks. Main steps: NO Add Filter/Add Group steps; Step 7 = "Enter the details as given below and click on [View]." on 04_condition_builder.
+- Next: inline crops, prep/mark rg_add_01..08 + rg_add_note_filter/group, mapping copies, preview.
+
+## Update 02/12/2026 10:20 - Rule Groups Add images marked
+- Inline crops (unmarked originals): icon_condition_edit (03), btn_view/btn_validate/btn_return/btn_add_filter/btn_add_group (04), btn_submit (03).
+- Prepped build/rg_add_01..08 + rg_add_note_filter/group (+ map_* no-border copies). Specs kept in build/rg_add_specs.json (original coords).
+- Marked img/rg_add_01..07 + notes; mapping copies (all unnumbered) in "mapping images/".
+  01: menu item - bottom-left circle covered the green ticks, so rule d -> bottom-right corner (box x1=365, clears scroll arrow by 2px).
+  03: one number where the fields box and the edit-icon box meet (icon left clear). 04: View beside the rows box, number in the gap.
+  05: Validate has Return on its left -> number on the right edge (rule d). 06/08: success bars NOT marked.
+- 08 is prepped only (img/rg_add_08.png has no marks) - see open question below.
+- Previews: output/previews/grm_rg_add_1..3.png.
+
+## Open questions (Rule Groups Add)
+3. Image 08: the visible TEST_GROUP row is the OLD record (30/11/2026, BDS_REFERENCE) - it is already in the grid behind
+   the pop-up in 03/07. The new record (T_ID_CARGO_NOTES_CDA / BN_REFERENCE) is not visible (Items 27 -> 28, likely page 2).
+   Options: user sends a screenshot showing the new record, OR keep 08 with no row box.
+4. A TEST_GROUP code already existed and the insert still succeeded - keep the PDC "The Rule Group Code should be unique."?
