@@ -119,3 +119,11 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Test build OK (Delete/Copy placeholder pages excluded - they still point at the missing rg_nav_01.png until their screenshots arrive).
 - Open: (1) PDC "The Rule Group Code should be unique." on Edit too? (2) crop the header off image 05? (3) "Rule Expression panel" name OK?
 - Next: Rule Groups Delete screenshots, then Copy.
+
+## Update 02/12/2026 10:41 - Rule Groups Edit answers
+- ANSWER (1): Edit gets the PDC "The Rule Group Code should be unique." (added to how_to_edit_rule_group.md).
+- ANSWER (2): crop the app header off image 05. build/rg_edit_05_src.png = 05_view_raw.png rows 50-911 (crop --box 0,50,1918,911; identical to 04's geometry, no white strip). Original kept untouched in screenshots/.
+  05 re-prepped + re-marked with coords -50: rule box [1135,387,1284,409] (unnumbered), Validate [1513,774,1597,811] n=9 right. Mapping copy re-made.
+- Previews refreshed: grm_rg_edit_2, grm_rg_edit_mapping_1, plus grm_rg_edit_05_cropped (edited image).
+- Open: (3) "Rule Expression panel" name - told the user, change if they want.
+- Rule Groups Edit DONE. Next: ask for the Rule Groups Delete screenshots, then Copy.

@@ -2,6 +2,9 @@
 title: How to Edit Rule Group
 status: Waiting
 ---
+## Pre defined conditions
+The Rule Group Code should be unique.
+
 ## Steps
 **Step 1** : Click on "**Rule Groups**" from the "**Global Restrictions Setup**" list.
 ![](../img/rg_add_01.png)

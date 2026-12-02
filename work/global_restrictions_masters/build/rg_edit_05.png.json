@@ -1,5 +1,5 @@
 {
- "source": "screenshots/Global Restrictions Masters/rule_groups_edit/05_view_raw.png",
+ "source": "work/global_restrictions_masters/build/rg_edit_05_src.png",
  "crop_left": 8,
  "crop_right": 0,
  "border": 21,
@@ -7,6 +7,6 @@
  "marked": false,
  "size": [
   1953,
-  954
+  904
  ]
 }
