@@ -173,3 +173,4 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Previews: grm_rg_delete_1 (flow), grm_rg_delete_mapping_1, grm_rg_delete_04_success_bar.
 - Test build OK (9 topics, no exclusions needed any more).
 - Rule Groups Add/Edit/Delete/Copy all drafted. Next: user review of Delete, then ask for the Rules screenshots (Add, Edit, Delete, Copy - same wording as Rule Groups).
+- 02/12/2026 11:31: user CONFIRMED the Delete page (locked). Next: Rules - Add first; user is attaching the Rules Add screenshots.
