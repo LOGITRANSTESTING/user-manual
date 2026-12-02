@@ -60,3 +60,15 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   added under rule_groups.md in outline.txt. Image names rg_nav_01, rg_<fn>_01..03 are placeholders.
 - [Save] / [Yes] in the drafts are placeholders until the real buttons are cropped from the user's screenshots.
 - Waiting for: answers to the draft questions + Rule Groups screenshots (see PR #32 conversation).
+
+## Update 02/12/2026 09:45 - How to Add Rule Group
+- Screenshots saved: screenshots/Global Restrictions Masters/rule_groups_add/01_menu .. 08_record_added.png
+  (01 = user's image 8 nav list; 02 = image 1 grid/Add; 03 pop-up 4 fields; 04 condition builder; 05 View -> rule on right;
+  06 Validation success; 07 back to pop-up, rule in Object Default Condition; 08 Record inserted successfully).
+- PDC (user): code should be unique -> "The Rule Group Code should be unique."
+- Draft wording in pages/how_to_add_rule_group.md (12 steps) - shown to user, NOT confirmed, images not marked yet.
+- Planned marking: 01 Rule Groups item n1; 02 Add n3; 03 pair popup (4 fields / condition-edit icon) n5;
+  04 pair popup (builder panel / View) n7; 05 right panel unnumbered + Validate n9; 06 success bar UNMARKED + Return n10;
+  07 Object Default Condition unnumbered + Submit n12; 08 success bar UNMARKED + new record box.
+- OPEN: 08_record_added.png does not show the new record (see questions in chat).
+- Edit/Delete/Copy and Rules/Rule Criteria reuse this wording once confirmed.
