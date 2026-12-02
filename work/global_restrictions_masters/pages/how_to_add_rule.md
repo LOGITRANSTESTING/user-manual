@@ -12,7 +12,7 @@ The Rule Code should be unique.
 **Step 3** : Click on {img:../img/r_btn_add.png}.
 ![](../img/r_add_02.png)
 **Step 4** : Upon clicking {img:../img/r_btn_add.png}, the user is shown Rules pop up screen.
-**Step 5** : Enter the "**Rule Code**", "**Rule Name**", "**Rule Group**", "**Rule Message**", "**Rule Effective Date Type**", "**Rule Effective From**", "**Rule Effective To**" and "**Rule Allowed Status**" as given below and click on {img:../img/icon_condition_edit.png}.
+**Step 5** : Enter the details as given below and click on {img:../img/icon_condition_edit.png}.
 ![](../img/r_add_03.png)
 **Step 6** : Upon clicking {img:../img/icon_condition_edit.png}, the user is shown Rules pop up screen.
 **Step 7** : Enter the details as given below and click on {img:../img/r_btn_view.png}.

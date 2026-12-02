@@ -47,7 +47,7 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - [ ] User to review the previews.
 - [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
 - [x] Rule Groups: Add, Edit, Copy, Delete - all confirmed by the user (locked).
-- [ ] Rules: Add drafted (Update 12:05 - waiting for the Step 5 answer); Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
+- [ ] Rules: Add drafted (Updates 12:05 / 12:07 - waiting for the user's review); Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] Rule Criteria: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
@@ -194,8 +194,9 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Page: pages/how_to_add_rule.md = Rule Groups Add wording; PDC "The Rule Code should be unique."; Step 11 field "Rule Expression";
   closing line names "TEST_CODE_ RULE_1". Added to outline.txt under rules.md.
 - Previews: grm_r_add_1..3 (flow + notes), grm_r_add_mapping_1/2. Test build OK (10 topics; page round-trip 10 shots + 12 icons, pixel-identical).
-- OPEN: Step 5 field list. Provisional = the 8 fields filled in the shot (Group Key Table left out - label not bold, no "?", value follows
-  the Rule Group). Asked: (a) 8 filled fields / (b) 7 mandatory (bold) only / (c) "Enter the details as given below and click on [icon]".
+- ANSWER 12:07 (Step 5 field list): the user chose the house line -> Step 5 = "Enter the details as given below and click on [tools icon]."
+  (no field names). Applied to pages/how_to_add_rule.md. Rule Groups Add (locked) keeps its 4 named fields.
+- Rules Add DONE (waiting for the user's review). Next: ask for the Rules Edit screenshots, then Delete, then Copy.
 
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
@@ -203,7 +204,8 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
 - All pages: Step 1 `Click on "**<Screen>**" from the "**Global Restrictions Setup**" list.` (list image, item n1, bottom-right corner -
   bottom-left covers the green ticks). Step 2 `Upon clicking "**<Screen>**", User will be shown the <Screen> screen.`
   Image 8 shows Rule Groups SELECTED -> need a list screenshot with Rules / Rule Criteria selected (one per screen).
-- Add: PDC (unique code) -> [Add] n3 -> pop-up -> `Enter the "**f1**", ... as given below and click on [next]` -> builder: `Enter the details
+- Add: PDC (unique code) -> [Add] n3 -> pop-up -> `Enter the details as given below and click on [next]` (user's choice on Rules Add, 12:07;
+  Rule Groups Add kept its named fields) -> builder: `Enter the details
   as given below and click on [View]` -> rule auto populated on the right -> [Validate] -> success -> [Return] -> rule in the condition field ->
   [Submit] -> `If successfully submitted, a success message is shown as given below and the "**X**" record is added.` + Notes (AND / OR header
   = group, rows = filters; Add Filter / Add Group images rebuilt on the first-set builder image, unnumbered boxes).
