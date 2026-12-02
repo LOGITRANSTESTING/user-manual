@@ -1,0 +1,24 @@
+{
+ "source": "screenshots/Global Restrictions Masters/01_main.png",
+ "crop_left": 0,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": false,
+ "marked": true,
+ "size": [
+  1919,
+  950
+ ],
+ "marks": [
+  {
+   "box": [
+    960,
+    246,
+    1197,
+    483
+   ],
+   "n": null,
+   "width": 4
+  }
+ ]
+}

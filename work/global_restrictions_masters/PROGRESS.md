@@ -8,19 +8,21 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Cover title: `ILISCyber - Global Data Maintenance - Global Restrictions Masters`.
 - The last three screenshots are data screens, each placed under a bold + underlined heading naming the screen,
   e.g. "Rule Groups - Result Grid", "Rules - Result Grid", "Rule Criteria - Result Grid".
-- Page tree (user's decision, 02/12/2026): NO Query Parameters, Result Grid, Group Functions, Single Functions
-  or Side Functions pages. The three data screens are pages at the level where Query Parameters would be:
+- Page tree (user's decision, 02/12/2026, FINAL): no Content Section, Query Parameters, Result Grid,
+  Group/Single/Side Functions pages. The three screens are direct children of the overview:
   ```
   ILISCyber - Global Data Maintenance - Global Restrictions Masters   (cover)
-  Global Restrictions Masters                                          (overview)
-    Content Section
-      Rule Groups
-      Rules
-      Rule Criteria
+  Global Restrictions Masters        (overview: blank description; main, sub, query screenshots; then
+                                      bold+underlined "Rule Groups - Result Grid", "Rules - Result Grid",
+                                      "Rule Criteria - Result Grid", each with its data screen)
+    Rule Groups                      (data screen only, NO "Result Grid" heading)
+    Rules                            (data screen only, NO "Result Grid" heading)
+    Rule Criteria                    (data screen only, NO "Result Grid" heading)
   ```
-  Page names follow the on-screen labels (Rule Groups / Rules / Rule Criteria).
+  Page names and order follow the on-screen Global Restrictions Setup list (Rule Groups, Rules, Rule Criteria).
 - Rule Groups / Rules / Rule Criteria are parent pages: each will get child How to pages for that screen's own
   functions (e.g. Add, Edit, Delete, Copy) - to be listed by the user.
+- Template: built-in house template (as in the earlier manuals) unless the user says otherwise.
 
 ## Screenshots (`screenshots/Global Restrictions Masters/`)
 | File | Content |
@@ -34,21 +36,18 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 
 ## Done
 - [x] Screenshots saved and committed.
-- [x] project.json and outline.txt created with the agreed tree.
+- [x] project.json and outline.txt with the final tree.
+- [x] Images: work/global_restrictions_masters/img/ov_01..06.png (ov_01 main + ov_02 sub with 4 px red tile box,
+      no number; ov_03 query; ov_04..06 data screens - all bordered, unmarked otherwise).
+      Mapping copies (no border) in `mapping images/`.
+- [x] Pages written: global_restrictions_masters.md, rule_groups.md, rules.md, rule_criteria.md (all Waiting).
+- [x] Preview sheets: output/previews/grm_overview.png, grm_overview_mapping.png. Test build OK (5 topics).
 
 ## Next
-- [ ] Main/sub images: 4 px red tile box (no number) + blue border; mapping copies.
-- [ ] Query and three data screens: grey side crop + blue border, unmarked; mapping copies.
-- [ ] Preview sheet in output/previews/.
-- [ ] Write page files.
-- [ ] "generate" -> gui build.
+- [ ] User to review the previews.
+- [ ] User to list the How to pages under Rule Groups / Rules / Rule Criteria and give their screenshots.
+- [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
 ## Open questions (waiting for the user)
-1. Template: use `template/ILISCyber_Template.gui` or the built-in house template?
-2. Body of the Rule Groups / Rules / Rule Criteria pages: data screen under the bold-underlined
-   "<Screen> - Result Grid" heading (proposed). Do the data screens also go on the overview page?
-3. Content Section page text: the default says "divided into two sections: Query Parameters, Result Grid" -
-   what should it say now?
-4. Query screen has Master Name + Go (no Search/Reset): where does the query screenshot go and what line for Go?
-5. Grid icons (edit, delete, copy): icon page wanted, or already created / not required?
-6. Which How to pages are needed (none yet)?
+1. Which How to pages under each screen (Add, Edit, Delete, Copy ...)?
+2. Grid icons (edit, delete, copy): icon page wanted, or not required?
