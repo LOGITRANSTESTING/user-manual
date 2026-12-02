@@ -51,3 +51,12 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 ## Open questions (waiting for the user)
 1. Which How to pages under each screen (Add, Edit, Delete, Copy ...)?
 2. Grid icons (edit, delete, copy): icon page wanted, or not required?
+
+## Update 02/12/2026 09:30 - How to pages
+- User: every screen (Rule Groups, Rules, Rule Criteria) gets Add, Edit, Delete, Copy. Draft Rule Groups first;
+  Rules and Rule Criteria reuse the SAME wording, only screenshots (and the screen name) change.
+- Inline crops from 04_rule_groups_grid.png (original): img/btn_add.png, icon_edit.png, icon_delete.png, icon_copy.png.
+- DRAFT pages (not confirmed, not in a build yet): pages/how_to_{add,edit,delete,copy}_rule_group.md,
+  added under rule_groups.md in outline.txt. Image names rg_nav_01, rg_<fn>_01..03 are placeholders.
+- [Save] / [Yes] in the drafts are placeholders until the real buttons are cropped from the user's screenshots.
+- Waiting for: answers to the draft questions + Rule Groups screenshots (see PR #32 conversation).
