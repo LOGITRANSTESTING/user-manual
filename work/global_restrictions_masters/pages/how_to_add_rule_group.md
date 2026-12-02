@@ -15,7 +15,7 @@ The Rule Group Code should be unique.
 **Step 5** : Enter the **Rule Group Code**, **Rule Group Name**, **Rule Object** and **Object Key Column** as given below and click on {img:../img/icon_condition_edit.png}.
 ![](../img/rg_add_03.png)
 **Step 6** : Upon clicking {img:../img/icon_condition_edit.png}, the user is shown Rule Groups pop up screen.
-**Step 7** : The **AND / OR** header is a group and the boxes below it are filters. Both can be added by clicking on {img:../img/btn_add_group.png} and {img:../img/btn_add_filter.png} respectively. Enter the details as given below and click on {img:../img/btn_view.png}.
+**Step 7** : Enter the conditions as given below and click on {img:../img/btn_view.png}.
 ![](../img/rg_add_04.png)
 **Step 8** : Upon clicking {img:../img/btn_view.png}, the rule is auto populated on the right side as given below.
 **Step 9** : Click on {img:../img/btn_validate.png}.
@@ -28,3 +28,10 @@ If successfully validated, a success message is shown as given below.
 ![](../img/rg_add_07.png)
 If successfully submitted, a success message is shown as given below and the "**TEST_GROUP**" record is added.
 ![](../img/rg_add_08.png)
+
+## Notes
+The **AND / OR** header is a group and the boxes below it are filters.
+Upon clicking {img:../img/btn_add_filter.png}, a new filter is added as given below.
+![](../img/rg_add_note_filter.png)
+Upon clicking {img:../img/btn_add_group.png}, a new group is added as given below.
+![](../img/rg_add_note_group.png)

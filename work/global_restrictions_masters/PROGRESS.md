@@ -76,3 +76,11 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 ## Update 02/12/2026 09:50 - Add Filter / Add Group sub-steps
 - Saved 04a_builder_empty, 04b_filter_added, 04c_group_added (record YU985083, empty builder state).
 - Proposed: split old Step 7 into Add Filter (04a mark btn -> 04b box new row) and Add Group (04a mark btn -> 04c box new group); steps renumber to 17. Awaiting user OK.
+
+## Update 02/12/2026 09:55 - Add Filter / Add Group moved to Notes
+- User: keep first-set images for the steps; Add Filter / Add Group go in a "## Notes" section at the end.
+- Step 7 now: "Enter the conditions as given below and click on [View]." (image 04_condition_builder).
+- Note images REBUILT to match the first set (base = 04_condition_builder, same grid/fields):
+  build/rg_note_filter.png = base + builder panel [422,425..1115,759] from 04b (dy+1) + BN_REFERENCE field text back from base
+  build/rg_note_group.png  = base + builder panel from 04c (dy+1). Checked: changes only inside the panel.
+- Planned note marks (unnumbered): Add Filter + new filter row; Add Group + new group row. Awaiting user OK.
