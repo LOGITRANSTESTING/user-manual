@@ -5,4 +5,5 @@ pages/global_restrictions_masters.md
     pages/how_to_delete_rule_group.md
     pages/how_to_copy_rule_group.md
   pages/rules.md
+    pages/how_to_add_rule.md
   pages/rule_criteria.md

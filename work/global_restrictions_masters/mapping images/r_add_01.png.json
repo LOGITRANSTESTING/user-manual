@@ -1,0 +1,23 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rules_add/01_menu.png",
+ "crop_left": 0,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": false,
+ "marked": true,
+ "size": [
+  1919,
+  859
+ ],
+ "marks": [
+  {
+   "box": [
+    2,
+    148,
+    365,
+    176
+   ],
+   "n": null
+  }
+ ]
+}

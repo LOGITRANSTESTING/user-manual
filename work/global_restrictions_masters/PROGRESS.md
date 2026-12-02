@@ -46,8 +46,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 ## Next
 - [ ] User to review the previews.
 - [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
-- [x] Rule Groups: Add, Edit, Copy, Delete drafted (updates below; Delete waiting for the user's review).
-- [ ] Rules: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
+- [x] Rule Groups: Add, Edit, Copy, Delete - all confirmed by the user (locked).
+- [ ] Rules: Add drafted (Update 12:05 - waiting for the Step 5 answer); Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] Rule Criteria: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
@@ -174,6 +174,28 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Test build OK (9 topics, no exclusions needed any more).
 - Rule Groups Add/Edit/Delete/Copy all drafted. Next: user review of Delete, then ask for the Rules screenshots (Add, Edit, Delete, Copy - same wording as Rule Groups).
 - 02/12/2026 11:31: user CONFIRMED the Delete page (locked). Next: Rules - Add first; user is attaching the Rules Add screenshots.
+
+## Update 02/12/2026 12:05 - Rules Add (draft, waiting for the Step 5 answer)
+- User: "this is for add, same rules" - 11 screenshots, saved in screenshots/Global Restrictions Masters/rules_add/:
+  01_menu (Rules selected in the list), 02_add (Rules grid), 03_popup_fields (Rules pop-up, Rule Expression empty), 04a_builder_empty (NOT used),
+  04b_filter_added / 04c_group_added (Notes), 04_condition_builder (filled builder), 05_view (rule on the right), 06_validated (Validation success),
+  07_return_submit (rule in Rule Expression), 08_record_added (Record inserted successfully + the new row).
+- Record code is really "TEST_CODE_ RULE_1" (space after "CODE_" - checked in the pop-up field and the grid row).
+- Notes images: 04b/04c show the SAME TEST_CODE_ RULE_1 pop-up as the main flow (pixel diff: only the builder panel differs, plus the
+  window glow grey/blue) -> NO rebuild needed (Rule Groups needed one because its note shots came from record YU985083).
+- No white edge strips. Dimmed shots: prep crop_left=8 = the uniform margin only (same as Rule Groups; the vertical "GLOBAL" label starts at x=8, kept).
+- Inline crops cut fresh from the Rules shots: img/r_btn_add (02), r_btn_view / r_btn_validate / r_btn_return / r_btn_add_filter /
+  r_btn_add_group (04), r_btn_submit (03). Tools icon = img/icon_condition_edit.png (pixel-identical, reused).
+- Marked img/r_add_01..08 + r_add_note_filter/group; mapping copies (all unnumbered) in "mapping images/". Specs: build/r_add_specs.json
+  (original coords, Rule Groups paddings): 01 Rules item n1 bottom-right; 02 Add n3; 03 fields + tools icon n5 where the boxes meet;
+  04 builder + View n7 in the gap; 05 rule text unnumbered + Validate n9 right edge; 06 Return n10 (success bar NOT marked);
+  07 Rule Expression area unnumbered + Submit n12; 08 new TEST_CODE_ RULE_1 row boxed, NO number, success bar NOT marked
+  (user's Add instruction "mark and show the new record"; same as Rule Groups Copy 05 - Rule Groups Add 08 had no box only because the new row was not visible).
+- Page: pages/how_to_add_rule.md = Rule Groups Add wording; PDC "The Rule Code should be unique."; Step 11 field "Rule Expression";
+  closing line names "TEST_CODE_ RULE_1". Added to outline.txt under rules.md.
+- Previews: grm_r_add_1..3 (flow + notes), grm_r_add_mapping_1/2. Test build OK (10 topics; page round-trip 10 shots + 12 icons, pixel-identical).
+- OPEN: Step 5 field list. Provisional = the 8 fields filled in the shot (Group Key Table left out - label not bold, no "?", value follows
+  the Rule Group). Asked: (a) 8 filled fields / (b) 7 mandatory (bold) only / (c) "Enter the details as given below and click on [icon]".
 
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
