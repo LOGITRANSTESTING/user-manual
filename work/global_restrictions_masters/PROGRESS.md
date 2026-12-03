@@ -331,3 +331,11 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
 - Marks build/rc_delete_specs.json: 02 row-1 delete icon n3 bottom centre; 03 --no-crop, Ok n5 left (btn_ok.png reused); 04 unmarked.
   img/rc_icon_delete.png cut fresh. Outline: Add, Edit, Delete, Copy (Rules order). Previews grm_rc_delete_1, grm_rc_delete_mapping_1.
 - Next: user review of the Rule Criteria pages; test build; overview pages (rule_groups/rules/rule_criteria) still image-only.
+
+## Update 03/12/2026 04:46 - Overview texts (from the SDS)
+- Source: SDS - Global Restriction Phase II V1.1 (copied to BRS/). User: main page = purpose of the sub module; Rule Groups / Rules /
+  Rule Criteria pages = purpose of each screen. Text placed ABOVE the images, "@11" paragraph style (Billing Activity content_section).
+- Main: purpose + numbered list of the 3 screens (replaces the earlier "blank description" decision). Rule Criteria: Mode / Value Type /
+  QC Level / Online QC values from the SDS; QC Level written "BL (Documentation), Booking or Both" (grid shows BL, SDS says Documentation);
+  closing line "The same Rule can be linked to many Rule Criteria records" (matches the Rule Code decision).
+- Test build OK (17 topics) -> /tmp only, no output .gui (only on "generate").
