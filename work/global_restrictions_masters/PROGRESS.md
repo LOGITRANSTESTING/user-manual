@@ -48,8 +48,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
 - [x] Rule Groups: Add, Edit, Copy, Delete - all confirmed by the user (locked).
 - [ ] Rules: Add drafted (Updates 12:05 / 12:07 - waiting for the user's review); Edit drafted (Updates 03/12 03:27 / 03:31 - note
-      moved to "## Notes" at the end; waiting for the user's review); Copy drafted (Update 03/12/2026 03:36 - waiting for review);
-      Delete - see "Reusable pattern" at the end (outline: insert how_to_delete_rule.md BEFORE how_to_copy_rule.md, Rule Groups order).
+      moved to "## Notes" at the end; waiting for the user's review); Copy drafted (Update 03/12/2026 03:36, mark fixed 03/12/2026 03:41); Delete
+      drafted (Update 03/12/2026 03:41). All four Rules pages waiting for the user's review.
 - [ ] Rule Criteria: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
@@ -249,6 +249,18 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   can also change the rule partially or completely as shown below. The unchanged details along with the changed details are copied
   into the new Rule under the "**Rule Code**" given by the user."
 - Previews grm_r_copy_1, grm_r_copy_mapping_1. Test build 12 topics; round-trip 8 images pixel-identical.
+
+## Update 03/12/2026 03:41 - Copy mark fix + Rules Delete (draft)
+- User: copy-icon number on the BOTTOM side, box extended a little so it sits without hiding the icon. img/r_copy_02 re-marked:
+  box [95,182,118,222] n3 "at" [106,222] (bottom centre); mapping copy re-made. SAME style used for the Delete icon (house rule now:
+  row icons -> box extended down, number at bottom centre).
+- Rules Delete screenshots (screenshots/Global Restrictions Masters/rules_delete/): 02_delete_icon = upload-68dba140 (sent twice),
+  03_alert_ok = upload-719e2696 (sent twice), 04_record_deleted = upload-e091b6d3 (sent twice; success bar present - no donor).
+- img/r_icon_delete.png = crop 68,157,84,176 (icon_delete.png not identical); btn_ok.png reused (pixel-identical at 764,440).
+- Marks (build/r_delete_specs.json): 02 box [64,205,87,245] n3 at bottom centre; 03 prepped --no-crop, Ok box [761,437,943,479] n5 left;
+  04 unmarked. Mapping copies unnumbered.
+- Page pages/how_to_delete_rule.md (Rule Groups Delete wording, "TEST_CODE_ RULE_1" removed, no PDC); outline: Delete before Copy.
+- Previews grm_r_copy_1 (re-made), grm_r_delete_1, mapping previews. Test build 13 topics; Delete 7 / Copy 8 images round-trip identical.
 
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.

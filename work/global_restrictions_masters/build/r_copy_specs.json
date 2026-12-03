@@ -1,7 +1,7 @@
 {
- "02": [{"box": [96, 182, 117, 205], "n": 3, "pos": "left"}],
+ "02": [{"box": [95, 182, 118, 222], "n": 3, "at": [106, 222]}],
  "03": "prep only (no marks) of build/r_copy_03_src.png = crop --box 0,49,1918,909 of 03_popup_copied_raw.png (app header off, Rule Groups Copy 03 precedent)",
  "04": [{"pair": {"big": [417, 288, 1598, 584], "btn": [1519, 594, 1597, 631]}, "n": 5, "type": "popup"}],
  "05": [{"box": [31, 178, 1902, 203], "n": null}],
- "_note": "Original coords. 02 copy icon of TEST_CODE_ RULE_1 (row 2 band y 181-206, glyph 100,186-113,201); number on the LEFT edge (house spot a): bottom-right/top-right/right covered the copy icon or the row text; left only overlaps the same row delete icon. 04 pair = whole entry area (all fields + Rule Expression, user: code mandatory, rule may change partly/completely) + Submit (same place as Rules Edit +1 px). 05 success bar already in the shot (no donor); new TEST_CODE_ RULE_2 row (band 178-203) boxed unnumbered."
+ "_note": "Original coords. 02 copy icon of TEST_CODE_ RULE_1 (row 2 band y 181-206, glyph 100,186-113,201); user 03:38: number on the BOTTOM side, box extended down to y 222 so it sits without hiding the icon. 04 pair = whole entry area (all fields + Rule Expression, user: code mandatory, rule may change partly/completely) + Submit (same place as Rules Edit +1 px). 05 success bar already in the shot (no donor); new TEST_CODE_ RULE_2 row (band 178-203) boxed unnumbered."
 }

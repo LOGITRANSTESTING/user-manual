@@ -7,5 +7,6 @@ pages/global_restrictions_masters.md
   pages/rules.md
     pages/how_to_add_rule.md
     pages/how_to_edit_rule.md
+    pages/how_to_delete_rule.md
     pages/how_to_copy_rule.md
   pages/rule_criteria.md
