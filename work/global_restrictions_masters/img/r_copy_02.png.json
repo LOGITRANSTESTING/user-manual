@@ -1,0 +1,28 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rules_copy/02_copy_icon.png",
+ "crop_left": 0,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": false,
+ "marked": true,
+ "size": [
+  1961,
+  908
+ ],
+ "marks": [
+  {
+   "box": [
+    92,
+    182,
+    120,
+    222
+   ],
+   "n": 3,
+   "pos": "bottomright",
+   "at": [
+    106,
+    222
+   ]
+  }
+ ]
+}

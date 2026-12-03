@@ -1,0 +1,32 @@
+{
+ "source": "work/global_restrictions_masters/build/rg_note_group.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1911,
+  858
+ ],
+ "marks": [
+  {
+   "box": [
+    655,
+    390,
+    775,
+    426
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    442,
+    430,
+    832,
+    468
+   ],
+   "n": null
+  }
+ ]
+}

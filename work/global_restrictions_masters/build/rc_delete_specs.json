@@ -1,0 +1,6 @@
+{
+ "02": [{"box": [55, 155, 83, 195], "n": 3, "pos": "bottomright", "at": [69, 195]}],
+ "03": [{"box": [761, 439, 944, 482], "n": 5, "pos": "left"}],
+ "04": "prep only (no marks) - success bar never marked, deleted record cannot be boxed",
+ "_note": "Rule Criteria Delete: 02 delete icon of row 1 (DZ/Export/Country/123456/Both/Yes) n3 bottom centre; 03 prepped --no-crop, Ok n5 left; 04 unmarked."
+}

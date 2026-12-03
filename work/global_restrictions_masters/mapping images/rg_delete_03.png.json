@@ -1,0 +1,23 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rule_groups_delete/03_alert_ok.png",
+ "crop_left": 0,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1919,
+  865
+ ],
+ "marks": [
+  {
+   "box": [
+    761,
+    437,
+    943,
+    479
+   ],
+   "n": null
+  }
+ ]
+}

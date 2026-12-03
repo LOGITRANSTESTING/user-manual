@@ -1,0 +1,33 @@
+{
+ "source": "work/global_restrictions_masters/build/rg_edit_05_src.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1911,
+  862
+ ],
+ "marks": [
+  {
+   "box": [
+    1135,
+    387,
+    1284,
+    409
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    1513,
+    774,
+    1597,
+    811
+   ],
+   "n": null,
+   "pos": "right"
+  }
+ ]
+}

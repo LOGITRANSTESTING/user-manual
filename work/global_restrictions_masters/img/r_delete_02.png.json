@@ -1,0 +1,28 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rules_delete/02_delete_icon.png",
+ "crop_left": 0,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": false,
+ "marked": true,
+ "size": [
+  1961,
+  905
+ ],
+ "marks": [
+  {
+   "box": [
+    61,
+    205,
+    89,
+    245
+   ],
+   "n": 3,
+   "pos": "bottomright",
+   "at": [
+    75,
+    245
+   ]
+  }
+ ]
+}

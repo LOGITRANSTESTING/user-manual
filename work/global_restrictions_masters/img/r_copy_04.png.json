@@ -1,0 +1,32 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rules_copy/04_code_changed_submit.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1953,
+  903
+ ],
+ "marks": [
+  {
+   "pair": {
+    "big": [
+     417,
+     288,
+     1598,
+     584
+    ],
+    "btn": [
+     1519,
+     594,
+     1597,
+     631
+    ]
+   },
+   "n": 5,
+   "type": "popup"
+  }
+ ]
+}

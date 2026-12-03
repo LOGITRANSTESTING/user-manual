@@ -1,0 +1,32 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rules_add/04c_group_added.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1911,
+  866
+ ],
+ "marks": [
+  {
+   "box": [
+    661,
+    357,
+    781,
+    394
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    448,
+    398,
+    838,
+    436
+   ],
+   "n": null
+  }
+ ]
+}

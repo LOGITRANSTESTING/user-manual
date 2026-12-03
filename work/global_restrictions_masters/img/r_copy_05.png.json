@@ -1,0 +1,23 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rules_copy/05_record_inserted.png",
+ "crop_left": 0,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": false,
+ "marked": true,
+ "size": [
+  1961,
+  905
+ ],
+ "marks": [
+  {
+   "box": [
+    31,
+    178,
+    1902,
+    203
+   ],
+   "n": null
+  }
+ ]
+}

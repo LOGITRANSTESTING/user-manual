@@ -1,0 +1,32 @@
+{
+ "source": "work/global_restrictions_masters/build/rg_note_filter.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1911,
+  858
+ ],
+ "marks": [
+  {
+   "box": [
+    538,
+    390,
+    652,
+    426
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    441,
+    430,
+    940,
+    465
+   ],
+   "n": null
+  }
+ ]
+}

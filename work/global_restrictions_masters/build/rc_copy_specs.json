@@ -1,0 +1,7 @@
+{
+ "02": [{"box": [79, 155, 107, 195], "n": 3, "pos": "bottomright", "at": [93, 195]}],
+ "03": [{"box": [889, 202, 1127, 267], "n": null},
+        {"box": [1519, 691, 1598, 730], "n": 5}],
+ "04": [{"box": [31, 254, 1873, 279], "n": null}],
+ "_note": "Rule Criteria Copy: 02 copy icon of row 1 n3 (row icon house rule); 03 changed Value Type field (Country -> Port), padded like Edit QC Level, unnumbered + Submit n5; 04 new copied row 5 (Port) boxed unnumbered, success bar NOT marked. Step 4 no image (only the edited pop-up shot)."
+}

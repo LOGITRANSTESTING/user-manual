@@ -1,0 +1,23 @@
+{
+ "source": "work/global_restrictions_masters/build/rg_copy_05_src.png",
+ "crop_left": 0,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": false,
+ "marked": true,
+ "size": [
+  1961,
+  903
+ ],
+ "marks": [
+  {
+   "box": [
+    31,
+    202,
+    1602,
+    227
+   ],
+   "n": null
+  }
+ ]
+}

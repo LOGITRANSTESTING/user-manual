@@ -1,0 +1,37 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rule_groups_edit/03_popup_fields.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1911,
+  858
+ ],
+ "marks": [
+  {
+   "box": [
+    417,
+    319,
+    1598,
+    374
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    1547,
+    385,
+    1597,
+    408
+   ],
+   "n": null,
+   "pos": "right",
+   "at": [
+    1561,
+    380
+   ]
+  }
+ ]
+}

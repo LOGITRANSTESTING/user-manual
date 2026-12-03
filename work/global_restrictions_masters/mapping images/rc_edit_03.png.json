@@ -1,0 +1,32 @@
+{
+ "source": "../../screenshots/Global Restrictions Masters/rule_criteria_edit/03_popup_submit.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 0,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1911,
+  864
+ ],
+ "marks": [
+  {
+   "box": [
+    1360,
+    268,
+    1604,
+    333
+   ],
+   "n": null
+  },
+  {
+   "box": [
+    1519,
+    692,
+    1598,
+    731
+   ],
+   "n": null
+  }
+ ]
+}
