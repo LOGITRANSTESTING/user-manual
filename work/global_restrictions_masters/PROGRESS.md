@@ -47,8 +47,9 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - [ ] User to review the previews.
 - [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
 - [x] Rule Groups: Add, Edit, Copy, Delete - all confirmed by the user (locked).
-- [ ] Rules: Add drafted (Updates 12:05 / 12:07 - waiting for the user's review); Edit drafted (Update 03/12 03:27 - waiting for the
-      note-placement answer); Delete, Copy - see "Reusable pattern" at the end (Copy shots may already be uploaded - see 03:27).
+- [ ] Rules: Add drafted (Updates 12:05 / 12:07 - waiting for the user's review); Edit drafted (Updates 03/12 03:27 / 03:31 - note
+      moved to "## Notes" at the end; waiting for the user's review); Delete, Copy - see "Reusable pattern" at the end (Copy shots may
+      already be uploaded - see 03:27).
 - [ ] Rule Criteria: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
@@ -224,6 +225,15 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Previews: grm_r_edit_1 (flow), grm_r_edit_2 (note), grm_r_edit_mapping_1/2. Test build OK (11 topics; How to Edit Rule 7 shots +
   4 icons; page round-trip text identical, 11 images pixel-identical).
 - Open (asking the user): note right above Step 5 (Rule Groups Edit position, recommended) or a "## Notes" section at the end (Rules Add style)?
+  -> ANSWERED 03/12/2026 03:31: "## Notes" section at the end (see next update).
+
+## Update 03/12/2026 03:31 - Rules Edit note moved to "## Notes"
+- User chose the Notes section at the end of the page (Rules Add style). pages/how_to_edit_rule.md: the "**Note** : ..." line + its
+  2 images removed from above Step 5; added after the closing image: empty line, "## Notes", "The user can also use the
+  [tools](Edit Process icon) to build the condition as shown below." (no "**Note** :" prefix, same as the Rules Add Notes) +
+  r_edit_note_edit_process + r_edit_note_builder. Images, marks, mapping copies and previews unchanged (labels do not mention placement).
+- Test build OK (11 topics; How to Edit Rule 7 shots + 4 icons; page round-trip: Notes last, 11 images pixel-identical in order).
+- Rules Edit DONE (waiting for the user's review). Next: Rules Delete / Copy screenshots.
 
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
@@ -240,8 +250,9 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
   `**Note** : ... Rule Expression panel ...` right above the builder edit step -> same as Add -> `... record is updated.`
   RULES EDIT CHANGE (user, 03/12/2026): NO builder steps. Step 4 = opened pop-up shown unmarked (Copy wording) -> Step 5 `The user can
   directly change the rule in the "**Rule Expression**" field as shown below and click on [Submit].` (pair: field + Submit) ->
-  `... record is updated.` (final grid unboxed, Rule Groups Edit 08 precedent) + `**Note** : The user can also use the [tools](Edit Process
-  icon) to build the condition as shown below.` + pop-up (icon boxed) + builder (rows boxed), unnumbered. Ask before applying to Rule Criteria.
+  `... record is updated.` (final grid unboxed, Rule Groups Edit 08 precedent) + "## Notes" at the END (user's choice 03:31):
+  `The user can also use the [tools](Edit Process icon) to build the condition as shown below.` + pop-up (icon boxed) + builder (rows
+  boxed), unnumbered. Ask before applying to Rule Criteria.
 - Copy: PDC -> copy icon -> `the user is shown <Screen> pop up screen with the details of the selected <Screen> record as given below.` (unmarked)
   -> `The user can edit the data as shown below and click on [Submit]. It is mandatory to change the "**<code>**" so that ... duplicate ... not allowed.`
   (two-box / one-number: entry area + Submit) -> final grid with the donor shot's success message moved in, new row boxed unnumbered.
