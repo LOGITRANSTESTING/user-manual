@@ -339,3 +339,4 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
   QC Level / Online QC values from the SDS; QC Level written "BL (Documentation), Booking or Both" (grid shows BL, SDS says Documentation);
   closing line "The same Rule can be linked to many Rule Criteria records" (matches the Rule Code decision).
 - Test build OK (17 topics) -> /tmp only, no output .gui (only on "generate").
+- 05:11 GENERATED: output/Global Data Maintenance - Global Restrictions Masters.gui (user asked).
