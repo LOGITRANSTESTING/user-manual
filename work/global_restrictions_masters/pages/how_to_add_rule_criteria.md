@@ -2,9 +2,6 @@
 title: How to Add Rule Criteria
 status: Waiting
 ---
-## Pre defined conditions
-The Rule Code should be unique.
-
 ## Steps
 **Step 1** : Click on "**Rule Criteria**" from the "**Global Restrictions Setup**" list.
 ![](../img/rc_add_01.png)

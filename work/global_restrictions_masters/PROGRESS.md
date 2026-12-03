@@ -311,5 +311,5 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
 - Pop-up has NO condition builder (Rule / Rule Group panels are read-only) -> Add = 5 steps: list -> Add -> pop-up -> enter details + Submit -> success.
 - Marks (build/rc_add_specs.json): 01 item n1 bottom-right; 02 Add n3; 03 fields unnumbered + Submit n5; 04 new row boxed unnumbered.
   Inline crops: img/rc_btn_add, img/rc_btn_submit. Mapping copies unnumbered. Previews grm_rc_add_1, grm_rc_add_mapping_1.
-- Page pages/how_to_add_rule_criteria.md (added to outline). OPEN: grid shows many rows with the same Rule Code -> confirm the PDC
-  "The Rule Code should be unique." (user said Rule Code at 03:50). Next: Edit / Delete / Copy screenshots.
+- Page pages/how_to_add_rule_criteria.md (added to outline).
+- ANSWER 04:31: Rule Code is NOT unique on Rule Criteria (duplicates in grid, duplicate saved OK) -> PDC REMOVED. Apply to Edit/Copy too (no uniqueness line; Copy needs no "mandatory to change" sentence - ask). Next: Edit / Delete / Copy screenshots.
