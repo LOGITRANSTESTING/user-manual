@@ -262,6 +262,11 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - Page pages/how_to_delete_rule.md (Rule Groups Delete wording, "TEST_CODE_ RULE_1" removed, no PDC); outline: Delete before Copy.
 - Previews grm_r_copy_1 (re-made), grm_r_delete_1, mapping previews. Test build 13 topics; Delete 7 / Copy 8 images round-trip identical.
 
+## Update 03/12/2026 03:45 - Row icon mark redone to the user's sample
+- User sent a sample (upload-0f0663fb, sent twice): box WIDER and centred on the icon, extended down, number at bottom centre.
+  r_copy_02 box [92,182,121,222] at [106,222]; r_delete_02 box [61,205,90,245] at [75,245] (+ mapping copies, previews).
+  HOUSE RULE for row icons from now on: box ~29 px wide centred on the glyph, from the row top to ~40 px down, number at bottom centre.
+
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
 Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen's list image, reused on all four pages.

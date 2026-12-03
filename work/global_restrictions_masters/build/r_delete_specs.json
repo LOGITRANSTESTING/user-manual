@@ -1,5 +1,5 @@
 {
- "02": [{"box": [64, 205, 87, 245], "n": 3, "at": [75, 245]}],
+ "02": [{"box": [61, 205, 90, 245], "n": 3, "at": [75, 245]}],
  "03": [{"box": [761, 437, 943, 479], "n": 5, "pos": "left"}],
  "04": "prep only (no marks) of 04_record_deleted.png - success bar already in the shot (no donor)",
  "_note": "02 delete icon of TEST_CODE_ RULE_1 (row 3 band 204-229, glyph 69,209-82,224); user (03/12 03:38): number on the BOTTOM side, box extended down so it sits without hiding the icon -> number at bottom centre. 03 prepped --no-crop (Rule Groups Delete precedent); Ok = btn_ok.png at 764,440 (pixel-identical), box = border + 4 px, number left. r_icon_delete.png = crop 68,157,84,176 (white row 1; icon_delete.png did not match)."
