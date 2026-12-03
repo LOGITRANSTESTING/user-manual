@@ -1,0 +1,23 @@
+{
+ "source": "screenshots/Global Restrictions Masters/rules_edit/07_note_builder.png",
+ "crop_left": 8,
+ "crop_right": 0,
+ "border": 21,
+ "dimmed": true,
+ "marked": true,
+ "size": [
+  1953,
+  905
+ ],
+ "marks": [
+  {
+   "box": [
+    413,
+    334,
+    1016,
+    453
+   ],
+   "n": null
+  }
+ ]
+}

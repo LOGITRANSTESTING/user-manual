@@ -1,0 +1,9 @@
+{
+ "02": [{"box": [20, 179, 57, 204], "n": 3, "pos": "left"}],
+ "03": "prep only (no marks) of 03_popup_opened.png - Step 4 pop-up as opened (Rule Groups Copy 03 precedent)",
+ "04": [{"pair": {"big": [417, 485, 1598, 583], "btn": [1519, 593, 1597, 630]}, "n": 5, "type": "popup"}],
+ "05": "prep only (no marks) of 05_record_updated.png - success bar never marked; updated row not boxed (Rule Groups Edit 08 precedent)",
+ "note_edit_process": [{"box": [1574, 487, 1597, 509], "n": null}],
+ "note_builder": [{"box": [413, 334, 1016, 453], "n": null}],
+ "_note": "Original-screenshot coords. 02: pencil of TEST_CODE_ RULE_1 (row 2, band y 179-204), left edge free (vertical 'G' starts at y 230) -> house spot a. 04 = Rules Add 07 boxes shifted (-6,+132) (Rule Expression field + Submit, pair). note_builder = Rules Add 04 builder margins on the 3-row builder (shot is Add 04 shifted -20,-20). note_edit_process = tight icon box (no number, so no left padding)."
+}

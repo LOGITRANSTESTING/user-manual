@@ -47,7 +47,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - [ ] User to review the previews.
 - [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
 - [x] Rule Groups: Add, Edit, Copy, Delete - all confirmed by the user (locked).
-- [ ] Rules: Add drafted (Updates 12:05 / 12:07 - waiting for the user's review); Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
+- [ ] Rules: Add drafted (Updates 12:05 / 12:07 - waiting for the user's review); Edit drafted (Update 03/12 03:27 - waiting for the
+      note-placement answer); Delete, Copy - see "Reusable pattern" at the end (Copy shots may already be uploaded - see 03:27).
 - [ ] Rule Criteria: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
@@ -198,6 +199,32 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   (no field names). Applied to pages/how_to_add_rule.md. Rule Groups Add (locked) keeps its 4 named fields.
 - Rules Add DONE (waiting for the user's review). Next: ask for the Rules Edit screenshots, then Delete, then Copy.
 
+## Update 03/12/2026 03:27 - Rules Edit (draft, waiting for the note-placement answer)
+- User: remove the condition builder and my list items 3-5 (builder / View / validation); the user changes the rule directly in the
+  "Rule Expression" field and clicks Submit -> record updated. Note: the user can also use the Edit Process icon to build the condition,
+  shown with images 5 and 6.
+- Screenshots (screenshots/Global Restrictions Masters/rules_edit/): 02_edit_icon = image 1 (grid, TEST_CODE_ RULE_1 row 2 selected),
+  03_popup_opened = image 2, 04_rule_changed_submit = image 3 ('944'/'509' -> '2000'/'3000'), 05_record_updated = image 4
+  (Record updated successfully), 06_note_edit_process = image 5, 07_note_builder = image 6. No white edge strips; dimmed crop_left 8
+  (full-width lines + faint anti-alias px only, same as Rules Add).
+- Same upload folder (2026-12-03-d0dc5a33) also holds 4 LATER uploads NOT in this message - they look like Rules COPY shots:
+  upload-d3cfeb39 (grid, copy icon), upload-b5967a19 (copy pop-up WITH app header), upload-1bc26191 (code -> TEST_CODE_ RULE_2),
+  upload-96db9e68 (Record inserted successfully, TEST_CODE_ RULE_2 row). Not saved/used yet - confirm when Copy comes up.
+- Inline crops: img/r_icon_edit.png = crop --box 36,157,54,176 of 02 (white row 1; icon_edit.png differs: Rules underline 2 px longer;
+  same margins as icon_edit). Reused (pixel-identical): img/r_btn_submit.png, img/icon_condition_edit.png.
+- Marks (build/r_edit_specs.json, original coords): 02 pencil box [20,179,57,204] n3 LEFT edge (house spot a - row 2 is above the
+  vertical "G" at y 230; Rule Groups Edit needed top-left only because its row touched the G); 03 unmarked (Step 4 image);
+  04 pair = Rule Expression field [417,485,1598,583] + Submit [1519,593,1597,630] n5 between (Rules Add 07 boxes shifted -6,+132);
+  05 unmarked (success bar never marked; updated row NOT boxed - Rule Groups Edit 08 left its visible TEST_GROUP_1 row unboxed);
+  note_edit_process tight unnumbered icon box [1574,487,1597,509]; note_builder unnumbered box [413,334,1016,453] (Add 04 margins, 3 rows).
+- Mapping copies: "mapping images/r_edit_02..05 + r_edit_note_edit_process/builder" (script-checked: red outlines only, 03/05 identical).
+- Page: pages/how_to_edit_rule.md (PDC "The Rule Code should be unique."; Steps 1-5 + closing "... "TEST_CODE_ RULE_1" record is updated.";
+  "**Note** : The user can also use the [tools](Edit Process icon) to build the condition as shown below." + 2 images, placed right
+  above Step 5 = the Rule Groups Edit note position). Added to outline.txt under how_to_add_rule.md.
+- Previews: grm_r_edit_1 (flow), grm_r_edit_2 (note), grm_r_edit_mapping_1/2. Test build OK (11 topics; How to Edit Rule 7 shots +
+  4 icons; page round-trip text identical, 11 images pixel-identical).
+- Open (asking the user): note right above Step 5 (Rule Groups Edit position, recommended) or a "## Notes" section at the end (Rules Add style)?
+
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
 Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen's list image, reused on all four pages.
@@ -211,6 +238,10 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
   = group, rows = filters; Add Filter / Add Group images rebuilt on the first-set builder image, unnumbered boxes).
 - Edit: PDC -> edit icon `(edit icon) of the required <Screen> record` -> `The user can edit the data as shown below and click on ...` ->
   `**Note** : ... Rule Expression panel ...` right above the builder edit step -> same as Add -> `... record is updated.`
+  RULES EDIT CHANGE (user, 03/12/2026): NO builder steps. Step 4 = opened pop-up shown unmarked (Copy wording) -> Step 5 `The user can
+  directly change the rule in the "**Rule Expression**" field as shown below and click on [Submit].` (pair: field + Submit) ->
+  `... record is updated.` (final grid unboxed, Rule Groups Edit 08 precedent) + `**Note** : The user can also use the [tools](Edit Process
+  icon) to build the condition as shown below.` + pop-up (icon boxed) + builder (rows boxed), unnumbered. Ask before applying to Rule Criteria.
 - Copy: PDC -> copy icon -> `the user is shown <Screen> pop up screen with the details of the selected <Screen> record as given below.` (unmarked)
   -> `The user can edit the data as shown below and click on [Submit]. It is mandatory to change the "**<code>**" so that ... duplicate ... not allowed.`
   (two-box / one-number: entry area + Submit) -> final grid with the donor shot's success message moved in, new row boxed unnumbered.
