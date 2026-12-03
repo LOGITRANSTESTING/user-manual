@@ -18,10 +18,10 @@
  "03": [
   {
    "box": [
-    1366,
-    274,
-    1598,
-    327
+    1360,
+    268,
+    1604,
+    333
    ],
    "n": null
   },
@@ -38,13 +38,13 @@
  "04": [
   {
    "box": [
-    31,
-    155,
-    1901,
-    180
+    1559,
+    153,
+    1724,
+    182
    ],
    "n": null
   }
  ],
- "_note": "Rule Criteria Edit (no builder): 02 edit icon of row 1 (DZ/Export/123456/Booking) n3 bottom centre (row icon house rule); 03 pop-up with QC Level changed to Both - QC Level field (label + dropdown) unnumbered (user 04:35) + Submit n5; 04 updated row 1 (QC Level Both) boxed unnumbered, success bar NOT marked. Only one pop-up shot (already edited) -> Step 4 has no image."
+ "_note": "Rule Criteria Edit (no builder): 02 edit icon of row 1 (DZ/Export/123456/Booking) n3 bottom centre (row icon house rule); 03 pop-up with QC Level changed to Both - QC Level field (label + dropdown) unnumbered (user 04:35) + Submit n5; 04 updated row 1 (QC Level Both) boxed unnumbered, success bar NOT marked. Only one pop-up shot (already edited) -> Step 4 has no image. User 04:36: QC Level box padded; 04 boxes only the changed QC Level cell (Both) of row 1."
 }
