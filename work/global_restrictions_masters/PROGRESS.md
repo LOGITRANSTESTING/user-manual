@@ -48,8 +48,8 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
 - [x] User listed the How to pages: Add, Edit, Delete, Copy for each screen (Update 09:30).
 - [x] Rule Groups: Add, Edit, Copy, Delete - all confirmed by the user (locked).
 - [ ] Rules: Add drafted (Updates 12:05 / 12:07 - waiting for the user's review); Edit drafted (Updates 03/12 03:27 / 03:31 - note
-      moved to "## Notes" at the end; waiting for the user's review); Delete, Copy - see "Reusable pattern" at the end (Copy shots may
-      already be uploaded - see 03:27).
+      moved to "## Notes" at the end; waiting for the user's review); Copy drafted (Update 03/12/2026 03:36 - waiting for review);
+      Delete - see "Reusable pattern" at the end (outline: insert how_to_delete_rule.md BEFORE how_to_copy_rule.md, Rule Groups order).
 - [ ] Rule Criteria: Add, Edit, Delete, Copy - see "Reusable pattern" at the end; screenshots to request.
 - [ ] "generate" -> `gui build work/global_restrictions_masters --out "output/Global Data Maintenance - Global Restrictions Masters.gui"`.
 
@@ -234,6 +234,21 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   r_edit_note_edit_process + r_edit_note_builder. Images, marks, mapping copies and previews unchanged (labels do not mention placement).
 - Test build OK (11 topics; How to Edit Rule 7 shots + 4 icons; page round-trip: Notes last, 11 images pixel-identical in order).
 - Rules Edit DONE (waiting for the user's review). Next: Rules Delete / Copy screenshots.
+
+## Update 03/12/2026 03:36 - Rules Copy (draft, waiting for the user's review)
+- User: tell the user to change the code; the rule can be changed partially or completely; unchanged + changed details are copied
+  into the new rule under the code given. PDC: code must differ from the original record's code (no duplicates).
+- Screenshots (screenshots/Global Restrictions Masters/rules_copy/): 02_copy_icon = upload-d3cfeb39 (sent twice, same file),
+  03_popup_copied_raw = upload-b5967a19 (app header, cropped: build/r_copy_03_src.png = crop --box 0,49,1918,909; offset 49 verified),
+  04_code_changed_submit = upload-1bc26191 (TEST_CODE_ RULE_2), 05_record_inserted = upload-96db9e68 (success bar already present - no donor).
+- Inline crops reused (pixel-identical): img/icon_copy.png, img/r_btn_submit.png.
+- Marks (build/r_copy_specs.json): 02 copy icon box [96,182,117,205] n3 LEFT edge (bottom-right/top-right/right hid the icon or row
+  text - shown to the user as options, A chosen by me, offer to change); 03 unmarked; 04 pair big [417,288,1598,584] (whole entry area)
+  + Submit [1519,594,1597,631] n5; 05 new TEST_CODE_ RULE_2 row [31,178,1902,203] unnumbered. Mapping copies unnumbered.
+- Page pages/how_to_copy_rule.md (outline after how_to_edit_rule.md). Step 5: "Change the "**Rule Code**" and click on [Submit]. The user
+  can also change the rule partially or completely as shown below. The unchanged details along with the changed details are copied
+  into the new Rule under the "**Rule Code**" given by the user."
+- Previews grm_r_copy_1, grm_r_copy_mapping_1. Test build 12 topics; round-trip 8 images pixel-identical.
 
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
