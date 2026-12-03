@@ -267,6 +267,11 @@ Final output: `output/Global Data Maintenance - Global Restrictions Masters.gui`
   r_copy_02 box [92,182,121,222] at [106,222]; r_delete_02 box [61,205,90,245] at [75,245] (+ mapping copies, previews).
   HOUSE RULE for row icons from now on: box ~29 px wide centred on the glyph, from the row top to ~40 px down, number at bottom centre.
 
+## Update 03/12/2026 03:48 - Row icon box = circle width
+- User: box too wide; left side must touch the circle edge like the right side. mark() auto-pads small 'button' boxes on the LEFT when
+  pos is left/None -> pass "pos":"bottomright" together with "at" (at wins, no pad). Box = [cx-14, rowtop+1, cx+14, cy] (circle r=14).
+  r_copy_02 [92,182,120,222] at [106,222]; r_delete_02 [61,205,89,245] at [75,245]. HOUSE RULE for row icons (supersedes previous).
+
 ## Reusable pattern for Rules / Rule Criteria (agreed on Rule Groups, 02/12/2026 11:31)
 Same wording as the Rule Groups pages; swap only the screen name, record names and on-screen field labels.
 Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen's list image, reused on all four pages.
