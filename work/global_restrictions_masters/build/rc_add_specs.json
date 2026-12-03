@@ -1,0 +1,8 @@
+{
+ "01": [{"box": [2, 173, 365, 200], "n": 1, "pos": "bottomright"}],
+ "02": [{"box": [27, 41, 106, 77], "n": 3}],
+ "03": [{"box": [417, 203, 1598, 392], "n": null},
+        {"box": [1519, 691, 1598, 730], "n": 5}],
+ "04": [{"box": [31, 203, 1901, 228], "n": null}],
+ "_note": "Rule Criteria Add (no condition builder): 01 list item n1; 02 Add n3; 03 filled pop-up fields unnumbered + Submit n5; 04 new DZ/Export/Both/Yes row (row 3) boxed unnumbered, success bar NOT marked."
+}
