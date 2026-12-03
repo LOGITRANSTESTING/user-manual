@@ -319,3 +319,9 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
 - Marks build/rc_edit_specs.json: 02 row-1 edit icon n3 (row icon house rule); 03 QC Level field only, padded (user 04:35-04:36) unnumbered + Submit n5; 04 changed QC Level cell "Both" of row 1 boxed unnumbered (user 04:36).
   img/rc_icon_edit.png cut fresh; Submit = rc_btn_submit. No PDC (Rule Code not unique). No builder -> 5 steps; Step 4 has no image
   (only one pop-up shot, already edited). Previews grm_rc_edit_1, grm_rc_edit_mapping_1. Next: Delete / Copy shots.
+
+## Update 03/12/2026 04:40 - Rule Criteria Copy (draft)
+- Shots (screenshots/Global Restrictions Masters/rule_criteria_copy/): 02_copy_icon, 03_popup_submit (Value Type Country -> Port), 04_record_added (new row 5).
+- Marks build/rc_copy_specs.json: 02 row-1 copy icon n3; 03 Value Type field padded (Edit QC Level style) + Submit n5; 04 new row boxed unnumbered.
+  img/rc_icon_copy.png cut fresh. No PDC and NO "mandatory to change" sentence (Rule Code not unique) - uses Rules Copy "unchanged details
+  along with the changed details are copied" line. Step 4 no image. Previews grm_rc_copy_1, grm_rc_copy_mapping_1. Next: Delete shots.
