@@ -325,3 +325,9 @@ Image names: r_<page>_0N (Rules), rc_<page>_0N (Rule Criteria); 01 = the screen'
 - Marks build/rc_copy_specs.json: 02 row-1 copy icon n3; 03 Value Type field padded (Edit QC Level style) + Submit n5; 04 new row boxed unnumbered.
   img/rc_icon_copy.png cut fresh. No PDC and NO "mandatory to change" sentence (Rule Code not unique) - uses Rules Copy "unchanged details
   along with the changed details are copied" line. Step 4 no image. Previews grm_rc_copy_1, grm_rc_copy_mapping_1. Next: Delete shots.
+
+## Update 03/12/2026 04:42 - Rule Criteria Delete (draft) - all Rule Criteria pages drafted
+- Shots (screenshots/Global Restrictions Masters/rule_criteria_delete/): 02_delete_icon, 03_alert_ok, 04_record_deleted.
+- Marks build/rc_delete_specs.json: 02 row-1 delete icon n3 bottom centre; 03 --no-crop, Ok n5 left (btn_ok.png reused); 04 unmarked.
+  img/rc_icon_delete.png cut fresh. Outline: Add, Edit, Delete, Copy (Rules order). Previews grm_rc_delete_1, grm_rc_delete_mapping_1.
+- Next: user review of the Rule Criteria pages; test build; overview pages (rule_groups/rules/rule_criteria) still image-only.
